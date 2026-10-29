@@ -1,4 +1,4 @@
-**ModSeeker v3**
+**ModSeeker**
 
 **Start Here**
 
